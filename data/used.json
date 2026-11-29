@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T05:57:09.923Z",
+ "generated_at": "2026-11-29T06:05:10.160Z",
  "regions": [
   "Skåne",
   "Halland",
@@ -13,17 +13,17 @@
  "scope": "Tesla Model Y for sale (sales_form = used), southern Sweden, all prices",
  "model": {
   "beta": [
-   504569,
-   -15929,
-   -11508,
-   54682,
-   50784,
-   79995,
-   143205
+   502674,
+   -15596,
+   -11490,
+   54507,
+   51661,
+   79843,
+   150321
   ],
   "n": 192,
-  "r2": 0.845,
-  "sd": 31684,
+  "r2": 0.855,
+  "sd": 31508,
   "features": [
    "intercept",
    "age (yr)",
@@ -41,20 +41,20 @@
    "url": "https://www.blocket.se/mobility/search/car?variant=1.8078.2000555",
    "kind": "used listings",
    "status": "ok",
-   "count": 189,
-   "my2025_checked": 19,
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "count": 190,
+   "my2025_checked": 16,
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   },
   {
    "name": "Wayke",
    "url": "https://www.wayke.se/sok/tesla/model-y",
    "kind": "used listings (dealers)",
    "status": "ok",
-   "count": 6,
-   "duplicates_of_blocket": 97,
-   "outside_regions": 467,
-   "total_sweden": 561,
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "count": 5,
+   "duplicates_of_blocket": 100,
+   "outside_regions": 457,
+   "total_sweden": 557,
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   },
   {
    "name": "Tesla used inventory",
@@ -62,7 +62,7 @@
    "kind": "used listings",
    "status": "blocked (HTTP 403)",
    "note": "Akamai bot wall",
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   },
   {
    "name": "Bytbil",
@@ -70,7 +70,7 @@
    "kind": "used listings",
    "status": "reachable, not used",
    "note": "same dealer stock as Blocket (same owner), HTML only — not scraped",
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   },
   {
    "name": "Kvdbil",
@@ -78,7 +78,7 @@
    "kind": "used listings",
    "status": "reachable, not used",
    "note": "auctions (current bid, not an asking price) — not used",
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   },
   {
    "name": "Carla",
@@ -86,7 +86,7 @@
    "kind": "used listings",
    "status": "blocked (HTTP 429)",
    "note": "Vercel bot checkpoint; Carla's cars are listed on Blocket anyway",
-   "fetched_at": "2026-11-27T05:57:09.923Z"
+   "fetched_at": "2026-11-29T06:05:10.160Z"
   }
  ],
  "excluded": [
@@ -326,7 +326,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 507,
-   "published": "2026-11-23",
+   "published": "2026-11-28",
    "vin_year": "M",
    "also": [
     {
@@ -428,7 +428,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-22",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -497,7 +497,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 455,
-   "published": "2026-11-24",
+   "published": "2026-11-28",
    "vin_year": "P",
    "also": [
     {
@@ -699,6 +699,33 @@
    "vin_year": "N"
   },
   {
+   "id": "blocket-28581254",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28581254",
+   "title": "Tesla Model Y Standard Range RWD Inkl. Autopilot Pano Drag",
+   "spec": "Standard Range RWD Inkl. Autopilot Pano Drag",
+   "price": 329900,
+   "price_ex_vat": 263920,
+   "year": 2023,
+   "km": 97360,
+   "location": "Norrköping",
+   "region": "Östergötland",
+   "seller": "Bråviken Bil AB",
+   "seller_type": "dealer",
+   "variant": "RWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 455,
+   "published": "2026-11-27",
+   "vin_year": "p",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/b10d364a-abdb-4ad0-85b4-b4607d2711df"
+    }
+   ]
+  },
+  {
    "id": "blocket-28135145",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/28135145",
@@ -720,6 +747,27 @@
    "vin_year": "P"
   },
   {
+   "id": "blocket-28587482",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28587482",
+   "title": "Tesla Model Y Long Range AWD 514hk | Drag",
+   "spec": "Long Range AWD 514hk | Drag",
+   "price": 334000,
+   "price_ex_vat": null,
+   "year": 2023,
+   "km": 130550,
+   "location": "Gällstad",
+   "region": "Västra Götaland",
+   "seller": "Bogstedt Bil AB",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 533,
+   "published": "2026-11-27",
+   "vin_year": "p"
+  },
+  {
    "id": "blocket-27273267",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27273267",
@@ -737,7 +785,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-17",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -764,12 +812,39 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 507,
-   "published": "2026-11-23",
+   "published": "2026-11-28",
    "vin_year": "M",
    "also": [
     {
      "source": "Wayke",
      "url": "https://www.wayke.se/objekt/1c8832e0-9f49-4080-abac-3837f012008e"
+    }
+   ]
+  },
+  {
+   "id": "blocket-27529837",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/27529837",
+   "title": "Tesla Model Y Long Range AWD 514hk !24mån garanti! Pano",
+   "spec": "Long Range AWD 514hk !24mån garanti! Pano",
+   "price": 334900,
+   "price_ex_vat": 267920,
+   "year": 2022,
+   "km": 150120,
+   "location": "Göteborg",
+   "region": "Västra Götaland",
+   "seller": "Moberg Bil Hisingen",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 542,
+   "published": "2026-11-27",
+   "vin_year": "N",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/2286d4f8-7833-4ddf-8ee3-2601d71823ee"
     }
    ]
   },
@@ -797,33 +872,6 @@
     {
      "source": "Wayke",
      "url": "https://www.wayke.se/objekt/34f3e0ae-5eef-4096-aeda-24ad6c79d0c8"
-    }
-   ]
-  },
-  {
-   "id": "blocket-27529837",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27529837",
-   "title": "Tesla Model Y Long Range AWD 514hk !24mån garanti! Pano",
-   "spec": "Long Range AWD 514hk !24mån garanti! Pano",
-   "price": 334900,
-   "price_ex_vat": 267920,
-   "year": 2022,
-   "km": 150120,
-   "location": "Göteborg",
-   "region": "Västra Götaland",
-   "seller": "Moberg Bil Hisingen",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 542,
-   "published": "2026-11-19",
-   "vin_year": "N",
-   "also": [
-    {
-     "source": "Wayke",
-     "url": "https://www.wayke.se/objekt/2286d4f8-7833-4ddf-8ee3-2601d71823ee"
     }
    ]
   },
@@ -975,8 +1023,8 @@
    "id": "blocket-27021832",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27021832",
-   "title": "Tesla Model Y Long Range AWD Autopilot Dragkrok Värmepump",
-   "spec": "Long Range AWD Autopilot Dragkrok Värmepump",
+   "title": "Tesla Model Y Long Range AWD Dragkrok Autopilot Värmepump",
+   "spec": "Long Range AWD Dragkrok Autopilot Värmepump",
    "price": 344600,
    "price_ex_vat": null,
    "year": 2023,
@@ -1018,33 +1066,6 @@
    "range_km": 533,
    "published": "2026-11-22",
    "vin_year": "n"
-  },
-  {
-   "id": "blocket-27713945",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27713945",
-   "title": "Tesla Model Y Standard Range Värmepump AP Drag Leasing",
-   "spec": "Standard Range Värmepump AP Drag Leasing",
-   "price": 344999,
-   "price_ex_vat": 275999,
-   "year": 2023,
-   "km": 72960,
-   "location": "Göteborg",
-   "region": "Västra Götaland",
-   "seller": "Riddermark Bil Göteborg",
-   "seller_type": "dealer",
-   "variant": "RWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 455,
-   "published": "2026-11-20",
-   "vin_year": "P",
-   "also": [
-    {
-     "source": "Wayke",
-     "url": "https://www.wayke.se/objekt/53c168bf-ab79-4f07-b49e-9711163a28ec"
-    }
-   ]
   },
   {
    "id": "blocket-28513422",
@@ -1095,6 +1116,27 @@
    ]
   },
   {
+   "id": "blocket-27158934",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/27158934",
+   "title": "Tesla Model Y Long Range AWD Long Range | Panorama | Kamera | Elstol",
+   "spec": "Long Range AWD Long Range | Panorama | Kamera | Elstol",
+   "price": 349500,
+   "price_ex_vat": 279600,
+   "year": 2022,
+   "km": 99460,
+   "location": "Hörby",
+   "region": "Skåne",
+   "seller": "AutoRemarketing Nordics AB",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 533,
+   "published": "2026-11-27",
+   "vin_year": "n"
+  },
+  {
    "id": "wayke-5a47b76c-3537-485d-bf6e-42bb55e0faf9",
    "source": "Wayke",
    "url": "https://www.wayke.se/objekt/5a47b76c-3537-485d-bf6e-42bb55e0faf9",
@@ -1133,7 +1175,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 455,
-   "published": "2026-11-24",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -1160,7 +1202,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-24",
+   "published": "2026-11-28",
    "vin_year": "P",
    "also": [
     {
@@ -1187,7 +1229,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 455,
-   "published": "2026-10-21",
+   "published": "2026-11-28",
    "vin_year": "P"
   },
   {
@@ -1208,7 +1250,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-25",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -1262,7 +1304,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-24",
+   "published": "2026-11-28",
    "vin_year": "P",
    "also": [
     {
@@ -1289,7 +1331,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-19",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -1297,6 +1339,27 @@
      "url": "https://www.wayke.se/objekt/6b20d044-6ad4-48d5-94df-963bae309fbb"
     }
    ]
+  },
+  {
+   "id": "blocket-26281129",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/26281129",
+   "title": "Tesla Model Y Standard Range RWD /3,99%/ Värmare / B-kamera / Drag",
+   "spec": "Standard Range RWD /3,99%/ Värmare / B-kamera / Drag",
+   "price": 349900,
+   "price_ex_vat": 279920,
+   "year": 2023,
+   "km": 63940,
+   "location": "Mantorp",
+   "region": "Östergötland",
+   "seller": "Fikratsson Bil AB MRF - handlare",
+   "seller_type": "dealer",
+   "variant": "RWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 455,
+   "published": "2026-11-27",
+   "vin_year": "p"
   },
   {
    "id": "blocket-26017233",
@@ -1339,48 +1402,6 @@
    "range_km": 455,
    "published": "2026-10-30",
    "vin_year": "p"
-  },
-  {
-   "id": "blocket-26281129",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/26281129",
-   "title": "Tesla Model Y Standard Range RWD /3,99%/ Värmare / B-kamera / Drag",
-   "spec": "Standard Range RWD /3,99%/ Värmare / B-kamera / Drag",
-   "price": 349900,
-   "price_ex_vat": 279920,
-   "year": 2023,
-   "km": 63940,
-   "location": "Mantorp",
-   "region": "Östergötland",
-   "seller": "Fikratsson Bil AB MRF - handlare",
-   "seller_type": "dealer",
-   "variant": "RWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 455,
-   "published": "2026-10-23",
-   "vin_year": "p"
-  },
-  {
-   "id": "blocket-27158934",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27158934",
-   "title": "Tesla Model Y Long Range AWD Long Range | Panorama | Kamera | Elstol",
-   "spec": "Long Range AWD Long Range | Panorama | Kamera | Elstol",
-   "price": 354500,
-   "price_ex_vat": 283600,
-   "year": 2022,
-   "km": 99460,
-   "location": "Hörby",
-   "region": "Skåne",
-   "seller": "AutoRemarketing Nordics AB",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 533,
-   "published": "2026-11-06",
-   "vin_year": "n"
   },
   {
    "id": "blocket-26203622",
@@ -1511,7 +1532,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 455,
-   "published": "2026-11-26",
+   "published": "2026-11-28",
    "vin_year": "R",
    "also": [
     {
@@ -1607,7 +1628,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-10-20",
+   "published": "2026-11-27",
    "vin_year": "p"
   },
   {
@@ -1830,27 +1851,6 @@
    "vin_year": null
   },
   {
-   "id": "wayke-01a1a124-23c2-7e62-905c-a8e895fdaea9",
-   "source": "Wayke",
-   "url": "https://www.wayke.se/objekt/01a1a124-23c2-7e62-905c-a8e895fdaea9",
-   "title": "Tesla Model Y Long Range AWD",
-   "spec": "Long Range AWD",
-   "price": 369900,
-   "price_ex_vat": null,
-   "year": 2022,
-   "km": 76700,
-   "location": "Malmö",
-   "region": "Skåne",
-   "seller": "Carstore Malmö",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": null,
-   "published": null,
-   "vin_year": null
-  },
-  {
    "id": "blocket-27530792",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27530792",
@@ -1868,7 +1868,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-23",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -1916,7 +1916,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-23",
+   "published": "2026-11-28",
    "vin_year": "N",
    "also": [
     {
@@ -1943,7 +1943,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-23",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -1972,6 +1972,60 @@
    "range_km": 455,
    "published": "2026-10-16",
    "vin_year": "P"
+  },
+  {
+   "id": "blocket-28579859",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28579859",
+   "title": "Tesla Model Y Long Range AWD 514hk Vitt läder Pano Elstol Navi 360",
+   "spec": "Long Range AWD 514hk Vitt läder Pano Elstol Navi 360",
+   "price": 379800,
+   "price_ex_vat": 303840,
+   "year": 2021,
+   "km": 54000,
+   "location": "Hisings Backa",
+   "region": "Västra Götaland",
+   "seller": "Kamux Göteborg",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 507,
+   "published": "2026-11-27",
+   "vin_year": "M",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/dac99030-0c89-4ae3-8388-8c3961d912c8"
+    }
+   ]
+  },
+  {
+   "id": "blocket-28578769",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28578769",
+   "title": "Tesla Model Y Long Range AWD Värmare Ljus interiör MOMS Pano",
+   "spec": "Long Range AWD Värmare Ljus interiör MOMS Pano",
+   "price": 379800,
+   "price_ex_vat": 303840,
+   "year": 2023,
+   "km": 87660,
+   "location": "Göteborg",
+   "region": "Västra Götaland",
+   "seller": "Riddermark Bil Göteborg",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 533,
+   "published": "2026-11-27",
+   "vin_year": "P",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/8df4d5bb-dc52-401e-8c1e-e00f125856e7"
+    }
+   ]
   },
   {
    "id": "blocket-28541828",
@@ -2108,7 +2162,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-23",
+   "published": "2026-11-27",
    "vin_year": "N",
    "also": [
     {
@@ -2183,7 +2237,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-22",
+   "published": "2026-11-27",
    "vin_year": "N",
    "also": [
     {
@@ -2273,7 +2327,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-25",
+   "published": "2026-11-28",
    "vin_year": "N",
    "also": [
     {
@@ -2300,7 +2354,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-19",
+   "published": "2026-11-27",
    "vin_year": "R",
    "also": [
     {
@@ -2484,27 +2538,6 @@
    "vin_year": "p"
   },
   {
-   "id": "blocket-28566586",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/28566586",
-   "title": "Tesla Model Y Long Range AWD 514hk / Dragkrok / Leasbar",
-   "spec": "Long Range AWD 514hk / Dragkrok / Leasbar",
-   "price": 398800,
-   "price_ex_vat": 319040,
-   "year": 2023,
-   "km": 74620,
-   "location": "Ljungsbro",
-   "region": "Östergötland",
-   "seller": "Ljungsbro Bilcenter AB",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 533,
-   "published": "2026-11-26",
-   "vin_year": "P"
-  },
-  {
    "id": "blocket-27599419",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27599419",
@@ -2522,7 +2555,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-23",
+   "published": "2026-11-28",
    "vin_year": "N",
    "also": [
     {
@@ -2570,7 +2603,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-25",
+   "published": "2026-11-27",
    "vin_year": "N",
    "also": [
     {
@@ -2645,7 +2678,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-20",
+   "published": "2026-11-28",
    "vin_year": "P",
    "also": [
     {
@@ -2735,15 +2768,15 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-10-30",
+   "published": "2026-11-28",
    "vin_year": "P"
   },
   {
    "id": "blocket-27020314",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27020314",
-   "title": "Tesla Model Y Long Range AWD Värmepump Dragkrok Autopilot",
-   "spec": "Long Range AWD Värmepump Dragkrok Autopilot",
+   "title": "Tesla Model Y Long Range AWD Dragkrok Värmepump Autopilot",
+   "spec": "Long Range AWD Dragkrok Värmepump Autopilot",
    "price": 408900,
    "price_ex_vat": null,
    "year": 2024,
@@ -2756,7 +2789,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-22",
+   "published": "2026-11-27",
    "vin_year": "R",
    "also": [
     {
@@ -2846,7 +2879,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-23",
+   "published": "2026-11-27",
    "vin_year": "P",
    "also": [
     {
@@ -2902,6 +2935,33 @@
    "range_km": 533,
    "published": "2026-11-04",
    "vin_year": "P"
+  },
+  {
+   "id": "blocket-28602348",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28602348",
+   "title": "Tesla Model Y Performance 534hk Värmare FSD Rattvärme MOMS",
+   "spec": "Performance 534hk Värmare FSD Rattvärme MOMS",
+   "price": 409800,
+   "price_ex_vat": 327840,
+   "year": 2022,
+   "km": 65480,
+   "location": "Göteborg",
+   "region": "Västra Götaland",
+   "seller": "Riddermark Bil Göteborg",
+   "seller_type": "dealer",
+   "variant": "PERF",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 514,
+   "published": "2026-11-28",
+   "vin_year": "N",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/9a64a154-a2a6-4f2c-863e-bf101d30a5bb"
+    }
+   ]
   },
   {
    "id": "blocket-27149267",
@@ -3000,25 +3060,31 @@
    "vin_year": "P"
   },
   {
-   "id": "blocket-27004860",
+   "id": "blocket-28586951",
    "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27004860",
-   "title": "Tesla Model Y Standard Range RWD",
-   "spec": "Standard Range RWD",
-   "price": 410000,
-   "price_ex_vat": null,
-   "year": 2023,
-   "km": 50000,
-   "location": "Oxie",
-   "region": "Skåne",
-   "seller": "Private seller",
-   "seller_type": "private",
-   "variant": "RWD",
+   "url": "https://www.blocket.se/mobility/item/28586951",
+   "title": "Tesla Model Y Long Range",
+   "spec": "Long Range",
+   "price": 414800,
+   "price_ex_vat": 331840,
+   "year": 2024,
+   "km": 82920,
+   "location": "Göteborg",
+   "region": "Västra Götaland",
+   "seller": "Riddermark Bil Göteborg",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
    "gen": "legacy",
    "gen_sure": true,
-   "range_km": 430,
-   "published": "2026-09-30",
-   "vin_year": "P"
+   "range_km": 533,
+   "published": "2026-11-27",
+   "vin_year": "R",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/3845ffe6-9852-4b04-a272-24dbd1e76ba4"
+    }
+   ]
   },
   {
    "id": "blocket-28116979",
@@ -3123,6 +3189,37 @@
    ]
   },
   {
+   "id": "blocket-26611337",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/26611337",
+   "title": "Tesla Model Y Long Range AWD 514hk !24mån garanti! Pano Läder Drag B-",
+   "spec": "Long Range AWD 514hk !24mån garanti! Pano Läder Drag B-",
+   "price": 419900,
+   "price_ex_vat": 335920,
+   "year": 2024,
+   "km": 75760,
+   "location": "Göteborg",
+   "region": "Västra Götaland",
+   "seller": "Moberg Bil Hisingen",
+   "seller_type": "dealer",
+   "variant": "LR_AWD",
+   "gen": "legacy",
+   "gen_sure": true,
+   "range_km": 533,
+   "published": "2026-11-27",
+   "vin_year": "R",
+   "also": [
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/172946de-6e69-4a6e-99dd-7033ab63ea69"
+    },
+    {
+     "source": "Wayke",
+     "url": "https://www.wayke.se/objekt/85d293ee-cfe7-4c61-bec2-e13617ef0ad4"
+    }
+   ]
+  },
+  {
    "id": "blocket-27940122",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/27940122",
@@ -3146,37 +3243,6 @@
     {
      "source": "Wayke",
      "url": "https://www.wayke.se/objekt/876eecdd-c688-45cd-ab71-ae01d593c202"
-    }
-   ]
-  },
-  {
-   "id": "blocket-26611337",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/26611337",
-   "title": "Tesla Model Y Long Range AWD 514hk !24mån garanti! Pano Läder Drag B-",
-   "spec": "Long Range AWD 514hk !24mån garanti! Pano Läder Drag B-",
-   "price": 419900,
-   "price_ex_vat": 335920,
-   "year": 2024,
-   "km": 75760,
-   "location": "Göteborg",
-   "region": "Västra Götaland",
-   "seller": "Moberg Bil Hisingen",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 533,
-   "published": "2026-11-19",
-   "vin_year": "R",
-   "also": [
-    {
-     "source": "Wayke",
-     "url": "https://www.wayke.se/objekt/172946de-6e69-4a6e-99dd-7033ab63ea69"
-    },
-    {
-     "source": "Wayke",
-     "url": "https://www.wayke.se/objekt/85d293ee-cfe7-4c61-bec2-e13617ef0ad4"
     }
    ]
   },
@@ -3757,7 +3823,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-06",
+   "published": "2026-11-28",
    "vin_year": "r"
   },
   {
@@ -3855,7 +3921,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-23",
+   "published": "2026-11-27",
    "vin_year": "R",
    "also": [
     {
@@ -3882,7 +3948,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-26",
+   "published": "2026-11-28",
    "vin_year": "R",
    "also": [
     {
@@ -3909,7 +3975,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-11-26",
+   "published": "2026-11-28",
    "vin_year": "R",
    "also": [
     {
@@ -3957,7 +4023,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-23",
+   "published": "2026-11-28",
    "vin_year": "P",
    "also": [
     {
@@ -3965,29 +4031,6 @@
      "url": "https://www.wayke.se/objekt/9820633b-17b6-462e-bc65-bf55903d0152"
     }
    ]
-  },
-  {
-   "id": "blocket-28568513",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/28568513",
-   "title": "Tesla Model Y Long Range AWD 7-Sits HW4 Drag Autopilot",
-   "spec": "Long Range AWD 7-Sits HW4 Drag Autopilot",
-   "price": 459900,
-   "price_ex_vat": 367920,
-   "year": 2025,
-   "km": 83530,
-   "location": "Kinna",
-   "region": "Västra Götaland",
-   "seller": "7H Bil AB",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 533,
-   "published": "2026-11-26",
-   "vin_year": "S",
-   "registered": "2024-12-06",
-   "gen_basis": "first registered 2024-12-06 (before Juniper deliveries)"
   },
   {
    "id": "blocket-27975595",
@@ -4078,7 +4121,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 600,
-   "published": "2026-11-24",
+   "published": "2026-11-27",
    "vin_year": "S",
    "registered": "2024-10-23",
    "gen_basis": "first registered 2024-10-23 (before Juniper deliveries)",
@@ -4107,7 +4150,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-09-09",
+   "published": "2026-11-28",
    "vin_year": "R"
   },
   {
@@ -4203,7 +4246,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 514,
-   "published": "2026-10-15",
+   "published": "2026-11-27",
    "vin_year": "s",
    "registered": "2024-10-24",
    "gen_basis": "first registered 2024-10-24 (before Juniper deliveries)"
@@ -4286,35 +4329,6 @@
    ]
   },
   {
-   "id": "blocket-27788814",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27788814",
-   "title": "Tesla Model Y Performance Värmepump Drag MOMS Kamera AP",
-   "spec": "Performance Värmepump Drag MOMS Kamera AP",
-   "price": 479900,
-   "price_ex_vat": 383920,
-   "year": 2025,
-   "km": 69430,
-   "location": "Halmstad",
-   "region": "Halland",
-   "seller": "Riddermark bil Halmstad",
-   "seller_type": "dealer",
-   "variant": "PERF",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 514,
-   "published": "2026-11-20",
-   "vin_year": "S",
-   "registered": "2024-11-15",
-   "gen_basis": "first registered 2024-11-15 (before Juniper deliveries)",
-   "also": [
-    {
-     "source": "Wayke",
-     "url": "https://www.wayke.se/objekt/68319f6c-f55d-42be-830c-8b5d3e4c0adb"
-    }
-   ]
-  },
-  {
    "id": "blocket-23267490",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/23267490",
@@ -4334,29 +4348,6 @@
    "range_km": 533,
    "published": "2026-10-01",
    "vin_year": "R"
-  },
-  {
-   "id": "blocket-27002859",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/27002859",
-   "title": "Tesla Model Y LONG RANGE AWD / HW4 / DRAG / AUTOPILOT / PANO/LEASBAR",
-   "spec": "LONG RANGE AWD / HW4 / DRAG / AUTOPILOT / PANO/LEASBAR",
-   "price": 488800,
-   "price_ex_vat": 391040,
-   "year": 2025,
-   "km": 45300,
-   "location": "Ängelholm",
-   "region": "Skåne",
-   "seller": "Autovibe",
-   "seller_type": "dealer",
-   "variant": "LR_AWD",
-   "gen": "legacy",
-   "gen_sure": true,
-   "range_km": 533,
-   "published": "2026-09-29",
-   "vin_year": "S",
-   "registered": "2025-02-03",
-   "gen_basis": "first registered 2025-02-03 (before Juniper deliveries)"
   },
   {
    "id": "blocket-28110730",
@@ -4397,7 +4388,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-25",
+   "published": "2026-11-28",
    "vin_year": "S",
    "registered": "2024-12-12",
    "gen_basis": "first registered 2024-12-12 (before Juniper deliveries)",
@@ -4449,7 +4440,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-20",
+   "published": "2026-11-28",
    "vin_year": "R",
    "also": [
     {
@@ -4532,7 +4523,7 @@
    "gen": "legacy",
    "gen_sure": true,
    "range_km": 533,
-   "published": "2026-11-22",
+   "published": "2026-11-27",
    "vin_year": "S",
    "registered": "2024-12-06",
    "gen_basis": "first registered 2024-12-06 (before Juniper deliveries)",
@@ -4565,29 +4556,6 @@
    "vin_year": null
   },
   {
-   "id": "blocket-28084770",
-   "source": "Blocket",
-   "url": "https://www.blocket.se/mobility/item/28084770",
-   "title": "Tesla Model Y Long Range AWD. 0% Ränta",
-   "spec": "Long Range AWD. 0% Ränta",
-   "price": 622500,
-   "price_ex_vat": null,
-   "year": 2025,
-   "km": 23500,
-   "location": "Bunkeflostrand",
-   "region": "Skåne",
-   "seller": "Private seller",
-   "seller_type": "private",
-   "variant": "LR_AWD",
-   "gen": "juniper",
-   "gen_sure": true,
-   "range_km": 600,
-   "published": "2026-11-08",
-   "vin_year": null,
-   "registered": "2025-09-17",
-   "gen_basis": "first registered 2025-09-17"
-  },
-  {
    "id": "blocket-28434461",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/28434461",
@@ -4605,7 +4573,7 @@
    "gen": "juniper",
    "gen_sure": true,
    "range_km": 600,
-   "published": "2026-11-21",
+   "published": "2026-11-27",
    "vin_year": "T",
    "also": [
     {
@@ -4632,7 +4600,7 @@
    "gen": "juniper",
    "gen_sure": true,
    "range_km": 586,
-   "published": "2026-11-26",
+   "published": "2026-11-28",
    "vin_year": "S",
    "registered": "2025-06-25",
    "gen_basis": "first registered 2025-06-25",
@@ -4723,6 +4691,27 @@
    ]
   },
   {
+   "id": "blocket-28589447",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28589447",
+   "title": "Tesla Model Y Performance",
+   "spec": "Performance",
+   "price": 650000,
+   "price_ex_vat": null,
+   "year": 2026,
+   "km": 58000,
+   "location": "Rolfstorp",
+   "region": "Halland",
+   "seller": "Private seller",
+   "seller_type": "private",
+   "variant": "PERF",
+   "gen": "juniper",
+   "gen_sure": true,
+   "range_km": 580,
+   "published": "2026-11-27",
+   "vin_year": "T"
+  },
+  {
    "id": "blocket-28187026",
    "source": "Blocket",
    "url": "https://www.blocket.se/mobility/item/28187026",
@@ -4740,7 +4729,7 @@
    "gen": "juniper",
    "gen_sure": true,
    "range_km": 600,
-   "published": "2026-11-12",
+   "published": "2026-11-28",
    "vin_year": "S",
    "registered": "2025-09-22",
    "gen_basis": "first registered 2025-09-22",
@@ -4771,6 +4760,29 @@
    "range_km": null,
    "published": "2025-09-05",
    "vin_year": null
+  },
+  {
+   "id": "blocket-28610988",
+   "source": "Blocket",
+   "url": "https://www.blocket.se/mobility/item/28610988",
+   "title": "Tesla Model Y Long Range AWD",
+   "spec": "Long Range AWD",
+   "price": 663000,
+   "price_ex_vat": null,
+   "year": 2025,
+   "km": 19500,
+   "location": "Jönköping",
+   "region": "Jönköping",
+   "seller": "Private seller",
+   "seller_type": "private",
+   "variant": "LR_AWD",
+   "gen": "juniper",
+   "gen_sure": true,
+   "range_km": 600,
+   "published": "2026-11-28",
+   "vin_year": "S",
+   "registered": "2025-09-20",
+   "gen_basis": "first registered 2025-09-20"
   },
   {
    "id": "blocket-28138416",
